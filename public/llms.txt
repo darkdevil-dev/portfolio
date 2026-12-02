@@ -1,0 +1,21 @@
+# Aman Gautam
+
+> Aman Gautam is an Android developer who publishes apps on Google Play. His projects cover typography, economic events, and everyday utilities.
+
+## Portfolio
+
+- [Aman Gautam's portfolio](https://vipamangautam.com/): About, apps, and social profiles.
+- [Google Play developer profile](https://play.google.com/store/apps/dev?id=8663227897723109688): Published Android apps.
+
+## Apps
+
+- [G-Font - Kit for Google Fonts](https://play.google.com/store/apps/details?id=app.gfont.andriod): Browse Google Fonts.
+- [Forex News: Economic Calendar](https://play.google.com/store/apps/details?id=com.forexnews.app): Follow economic events.
+- [Save Status - Download Status](https://play.google.com/store/apps/details?id=com.dartdl.app): Save statuses on Android.
+
+## Social profiles
+
+- [X](https://x.com/BuildByAman)
+- [Medium](https://0xaman.medium.com/)
+- [LinkedIn](https://www.linkedin.com/in/devsaman/)
+- [Instagram](https://www.instagram.com/xaiaman/)
